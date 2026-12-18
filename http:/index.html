@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتب وطنية | حجز تذاكر بصات - بورتسودان</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🚌 مكتب وطنية</h1>
+<p>لحجز تذاكر البصات السفرية</p>
+<p>📍 بورتسودان - السوق الشعبي</p>
+<a href="tel:0904486394" class="call-btn">📞 اتصل الآن: 0904486394</a>
+</header>
+<div class="hero">
+<img src="bus1.jpg" alt="بصات وطنية">
+<div class="hero-text">رحلتك معنا .. أمان وراحة وفخامة</div>
+</div>
+<section class="routes">
+<h2>خطوط الرحلات من بورتسودان</h2>
+<div class="grid">
+<div class="card"><img src="bus2.jpg"><h3>بورتسودان ➜ الخرطوم</h3><p class="price">245,000 جنيه</p><p>رحلة يومية - 7 صباحاً</p><button onclick="selectTrip(0)">احجز الآن</button></div>
+<div class="card"><img src="bus3.jpg"><h3>بورتسودان ➜ حلفا الجديدة</h3><p class="price">205,000 جنيه</p><p>رحلة يومية - 7 صباحاً</p><button onclick="selectTrip(1)">احجز الآن</button></div>
+<div class="card"><img src="bus4.jpg"><h3>بورتسودان ➜ كسلا</h3><p class="price">192,000 جنيه</p><p>رحلة يومية - 8 صباحاً</p><button onclick="selectTrip(2)">احجز الآن</button></div>
+<div class="card"><img src="bus5.jpg"><h3>بورتسودان ➜ شندي</h3><p class="price">192,000 جنيه</p><p>رحلة يومية - 6 صباحاً</p><button onclick="selectTrip(3)">احجز الآن</button></div>
+<div class="card"><img src="bus1.jpg"><h3>بورتسودان ➜ عطبرة</h3><p class="price">168,000 جنيه</p><p>رحلة يومية - 7 صباحاً</p><button onclick="selectTrip(4)">احجز الآن</button></div>
+</div>
+</section>
+<section class="gallery">
+<h2>أسطول بصات وطنية</h2>
+<div class="grid">
+<img src="bus1.jpg"><img src="bus2.jpg"><img src="bus3.jpg"><img src="bus4.jpg"><img src="bus5.jpg">
+</div>
+</section>
+<section class="payment">
+<h2>💳 طريقة الدفع - بنكك</h2>
+<p>بعد الحجز، حول قيمة التذاكر على حساب بنكك:</p>
+<div class="bank-card">
+<p>رقم الحساب: <b style="font-size:22px;">8618249</b></p>
+<p>الاسم: <b>عبدالله خالد عبدالله</b></p>
+<p>البنك: بنك الخرطوم - بنكك</p>
+</div>
+<p>⚠️ بعد التحويل، ارسل صورة الإشعار في واتساب المكتب للتأكيد</p>
+<a href="https://wa.me/249116433310?text=سلام عليكم، عايز ارسل اشعار تحويل بنكك لحجز بص" class="wa-btn">📤 ارسل الإشعار واتساب</a>
+</section>
+<section class="booking" id="booking">
+<h2>احجز تذكرتك الآن</h2>
+<form onsubmit="book(event)">
+<label>الاسم الكامل</label>
+<input type="text" id="name" required placeholder="اكتب اسمك بالكامل">
+<label>رقم التلفون</label>
+<input type="tel" id="phone" required placeholder="09xxxxxxxx">
+<label>اختر الرحلة</label>
+<select id="trip">
+<option>بورتسودان ➜ الخرطوم - 245,000 ج</option>
+<option>بورتسودان ➜ حلفا الجديدة - 205,000 ج</option>
+<option>بورتسودان ➜ كسلا - 192,000 ج</option>
+<option>بورتسودان ➜ شندي - 192,000 ج</option>
+<option>بورتسودان ➜ عطبرة - 168,000 ج</option>
+</select>
+<label>تاريخ السفر</label>
+<input type="date" id="date" required>
+<label>عدد المقاعد</label>
+<input type="number" id="seats" min="1" max="10" value="1">
+<div class="total" id="totalBox">الإجمالي: 245,000 جنيه</div>
+<button type="submit">✅ تأكيد الحجز عبر واتساب</button>
+</form>
+</section>
+<footer>
+<p>📍 بورتسودان - السوق الشعبي</p>
+<p>📞 اتصال: 0904486394 | 💬 واتساب: 0116433310</p>
+<p>مكتب وطنية © 2026</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
